@@ -29,7 +29,7 @@ int main (void) {
     return 0;
 }
 
-
+```
 
 
 ## Exercício 2
@@ -61,10 +61,6 @@ int main (void) {
     return 0;
 }
 ```
-
-
-
-
 
 ## Exercício 3
 
